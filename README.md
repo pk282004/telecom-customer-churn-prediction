@@ -61,11 +61,12 @@ telecom-customer-churn-prediction/
 
 ---
 
+
 ## 🚀 How to Run Locally
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com<your-username>/telecom-customer-churn-prediction.git
+   git clone https://github.com/pk282004/telecom-customer-churn-prediction.git
    cd telecom-customer-churn-prediction
    ```
 
